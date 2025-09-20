@@ -1,0 +1,150 @@
+:root {
+  --color-bg-blue: #4694dc;
+  --color-bg-light: #e5e5e5;
+  --color-text-light: #fff;
+  --color-text-grey: #9ca3af;
+  --color-text-dark: #000;
+  --color-button-bg: #fff;
+}
+
+.index_hero__wrapper {
+  padding-top: 154px;
+  color: var(--color-text-light);
+  background-color: var(--color-bg-blue);
+}
+
+.container {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.index_hero {
+}
+
+.index_hero__title {
+  font-size: 56px;
+  font-weight: 600;
+  margin-bottom: 68px;
+}
+
+.indec_hero__description {
+  font-weight: 300;
+  margin-bottom: 48px;
+  letter-spacing: 4%;
+}
+
+.btn {
+  padding: 18px 40px;
+  background-color: var(--color-button-bg);
+  margin-bottom: 122px;
+}
+
+.our_services__wrapper {
+  margin-top: 100px;
+}
+
+.our_services {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.our_services__title {
+  margin-bottom: 24px;
+  letter-spacing: 3.3px;
+  color: var(--color-text-dark);
+}
+
+.our_services__description {
+  margin-bottom: 80px;
+  max-width: 43ch;
+  letter-spacing: 4%;
+  text-align: center;
+}
+
+.list_service {
+  width: 80%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  height: 100px;
+}
+
+.service {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 21px;
+  width: 270px;
+  height: 100%;
+}
+
+.service__img {
+}
+
+.service_description {
+}
+
+.our_members__wrapper {
+  padding: 160px 0;
+}
+
+.our_members {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.our_members__title {
+  margin-bottom: 24px;
+  letter-spacing: 3.3px;
+  color: var(--color-text-dark);
+}
+
+.our_members__description {
+  letter-spacing: 4%;
+  max-width: 50ch;
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.list_members {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 40px;
+}
+
+.member {
+  -webkit-box-shadow: -14px 12px 49px 13px rgba(34, 60, 80, 0.2);
+  -moz-box-shadow: -14px 12px 49px 13px rgba(34, 60, 80, 0.2);
+  box-shadow: -14px 12px 49px 13px rgba(34, 60, 80, 0.2);
+  border-radius: 11px;
+  width: 260px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 20px;
+  gap: 10px;
+}
+
+.member__img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.member_title {
+  color: var(--color-text-dark);
+  font-size: 12px;
+}
+
+.member_description {
+  font-style: italic;
+  font-size: 11px;
+}
